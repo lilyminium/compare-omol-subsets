@@ -1,0 +1,24 @@
+[workspace]
+name = "compare-omol-subsets"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-64"]
+
+[dependencies]
+python = "3.12.*"
+numpy = "*"
+scipy = "*"
+polars = "*"
+pyarrow = "*"
+h5py = "*"
+matplotlib = "*"
+rdkit = "*"
+pytest = "*"
+tqdm = "*"
+aria2 = ">=1.37.0,<2"
+openff-toolkit-base = ">=0.19.1,<0.20"
+
+[pypi-dependencies]
+omolcmp = { path = ".", editable = true }
+
+[tasks]
+test = "pytest -q tests"

@@ -1,0 +1,47 @@
+{
+  "label": "SPICE 2.0.1 ωB97M-D3BJ/def2-TZVPPD",
+  "subset_families": [
+    [
+      "^SPICE PubChem Set \\d+ ",
+      "PubChem"
+    ],
+    [
+      "^SPICE PubChem Boron Silicon",
+      "PubChem B/Si"
+    ],
+    [
+      "^SPICE Solvated",
+      "Solvated (PubChem + amino acids)"
+    ],
+    [
+      "^SPICE DES370K",
+      "DES370K dimers (+ supplement)"
+    ],
+    [
+      "^SPICE DES Monomers",
+      "DES monomers"
+    ],
+    [
+      "^SPICE Dipeptides",
+      "Dipeptides"
+    ],
+    [
+      "^SPICE Amino Acid Ligand",
+      "Amino acid–ligand"
+    ],
+    [
+      "^SPICE Ion Pairs",
+      "Ion pairs"
+    ],
+    [
+      "^SPICE Water Clusters",
+      "Water clusters"
+    ]
+  ],
+  "ecp_core_electrons": {
+    "53": 28
+  },
+  "ecp_note": "ASSUMPTION (not sourced): def2 basis sets replace 28 core electrons of I by an ECP in both codes. Supported empirically: the dE-vs-electron fit R2 rises from 0.9913 (all electrons) to 0.9994 (ECP-adjusted).",
+  "per_electron_reference_hartree": 0.0048469003,
+  "per_electron_reference_note": "VV10 beta = (1/32)(3/b^2)^(3/4) with b = 6 (omegaB97M-V); E_c^VV10 = E_c^nl + beta*N, arXiv:1009.1421 Eqs. 11-13; b = 6 from JCP 144, 214110 Table III"
+}

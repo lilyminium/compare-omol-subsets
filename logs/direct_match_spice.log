@@ -1,0 +1,8 @@
+{
+ "n_query": 1968068,
+ "tol_A": 0.0001,
+ "matched_unique": 1966908,
+ "ambiguous_dropped": 1160,
+ "unmatched_queries": 0,
+ "max_dx_A": 9.5367431640625e-06
+}
