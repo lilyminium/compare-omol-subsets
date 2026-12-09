@@ -1,6 +1,0 @@
-pyproject.toml
-src/omolcmp/__init__.py
-src/omolcmp.egg-info/PKG-INFO
-src/omolcmp.egg-info/SOURCES.txt
-src/omolcmp.egg-info/dependency_links.txt
-src/omolcmp.egg-info/top_level.txt
